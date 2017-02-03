@@ -1,0 +1,6 @@
+* [Home](https://github.com/CMPUT401W17Words/WordsOverTime/wiki)
+* [Sprint 1](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Sprint-1)
+    * [Storyboard And UI](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Storyboard-and-UI)
+    * [User Stories](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/User-Stories)
+    * [Glossary](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Glossary)
+    * [Project Management](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Project-Management)

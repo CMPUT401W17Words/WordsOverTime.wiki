@@ -36,11 +36,11 @@ Ensure that if a location source from which there are no articles to be found, a
 
 9) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x appears in the article.
 
--Test: ?
+-Test: input x and y and the specific chunk of corpus in which the probability or x y both in the article is known, and verify that the output is the expected result. 
 
 10) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x does not appear in the article.
 
--Test: ?
+-Test: input x and y and the specific chunk of corpus in which the probabilities of interest is  known, and verify that the output is the expected result. 
 
 11) As a user, I want to specify a document and receive the average valence of all words contained in that document which also appear in the given sentiment dictionary.
 
@@ -54,7 +54,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: Input a document with few words whose tf-idf  and valence values are known and verify that the output contains the correct words and their associated values. Test with documents with fewer than five words that appear in both the document and the sentiment dictionary to ensure that cases like this are properly handled (for example if there are only three, then the output should include only those three words and nothing extra)
 
-14) As a user, I want to specify a document and receive the average average arousal of the five words in the document with the highest tf-idf values.
+14) As a user, I want to specify a document and receive the average arousal of the five words in the document with the highest tf-idf values.
 
 -Test: Input a document with few words whose tf-idf and arousal values are known and verify that the output contains the correct words and their associated values. Test with documents with fewer than five words that appear in both the document and the sentiment dictionary to ensure that cases like this are properly handled (for example if there are only three, then the output should include only those three words and nothing extra)
 

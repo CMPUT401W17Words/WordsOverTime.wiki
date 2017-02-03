@@ -1,15 +1,15 @@
 **Glossary**
 
-corpus - a set of words
+Corpus - A large and structured set of text.
 
-CBOW/continuous bag of word - a model that predicts a target word from its context
+CBOW/Continuous Bag of Word - A model that predicts a target word from its context.
 
-skipgram -  a model that predicts context from a target word
+Skipgram - A model that predicts context from a target word.
 
-similarity - a measure of likeness between words based on their vectors
+Similarity - A measure of likeness between words based on their vectors. Within our system, it is given as cos(theta).
 
-tf-idf/term frequency inverse document - a measure of word importance
+TF-IDF (Term Frequency-Inverse Document Frequency) - A way of measuring the importance of a word within a document by looking at its frequency.
 
-Valence
+Valence - The positivity or negativity surrounding a word.
 
-Arousal
+Arousal - The strength of the response gotten from a word.

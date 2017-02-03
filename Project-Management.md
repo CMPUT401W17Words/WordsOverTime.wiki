@@ -1,4 +1,5 @@
 (insert nice picture or something of user-story map)
+(working on it, will upload soon)
 
 **Member responsibilities overview:**
 * HTML will be handled by Xingqi

@@ -8,6 +8,9 @@ Newspaper articles on Albertan natural resources, to be used as input: http://ww
 Tools to calculate tfidf: 
 https://textblob.readthedoc.io/en/latet/index.html
 
+Cybera computing Cloud:
+https://www.cybera.ca/
+
 Django web framework:
 https://docs.djangoproject.com/en/1.10/
 

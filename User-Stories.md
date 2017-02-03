@@ -48,7 +48,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 12) As a user, I want to specify a document and receive the average arousal of all words contained in that document which also appear in the given sentiment dictionary.
 
--Test:Test with a document that contains few words which appear in the sentiment dictionary, whose average arousal is known, and verify that the output contains all of the expected words and associated values.
+-Test: Input a document that contains few words which appear in the sentiment dictionary, whose average arousal is known, and verify that the output contains all of the expected words and associated values.
 
 13) As a user, I want to specify a document and receive the average valence of the five words in the document with the highest tf-idf values.
 
@@ -60,11 +60,11 @@ Ensure that if a location source from which there are no articles to be found, a
 
 15) As a user, I want to specify articles by chunk and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
 
--Test: Test with an input of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data.
+-Test: Input a chunk of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data.
 
 16) As a user, I want to specify articles by a list of keywords and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
 
--Test:Test with an input of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data. Verify that all articles which are expected to appear given a certain keyword actually do appear in the data by using a small set of articles and choosing a keyword for which the articles that it appears in and does not appear in are known.
+-Test: Input a list of keywords that appear in articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data. Verify that all articles which are expected to appear given a certain keyword actually do appear in the data by using a small set of articles and choosing a keyword for which the articles that it appears in and does not appear in are known.
 
 17) As a user, I want to receive a .csv file of any visualized data that is output.
 
@@ -74,7 +74,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 S1) As a user, I want to receive a visual representation of how pairwise distances in a given list of words changes across time.
 
--Test:
+-Test: Input a list of words for which the change in pairwise distance over time is known, and verify that the visual output accurately captures this data.
 
 S2) As a user, I want to be able to automatically harvest documents and their metadata from a database.
 

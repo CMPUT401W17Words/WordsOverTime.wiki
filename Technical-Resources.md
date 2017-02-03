@@ -16,3 +16,6 @@ https://dev.mysql.com/doc/
 
 Apache web server:
 https://httpd.apache.org/docs/
+
+StoriesOnBoard story-mapping tools:
+http://storiesonboard.com/

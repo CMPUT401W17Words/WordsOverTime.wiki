@@ -1,1 +1,3 @@
-d
+**Project Overview**
+
+Google has released a set of tools for building distributed representations of words from a corpus of text. These tools represent individual words with a 300 feature matrix that encodes contextual information about each word. There is growing interest in the ability to relate words by their context and sentimental meaning over time as it can provide insight into various language used by the media, and Google’s tools provide a way to do that. This project will integrate Google’s language analysis tools into a web-based service for analysing word meanings over time. Immediate users will be researchers interested in language analysis, but it also has use in industries that would be interested in tracking sentimental changes in words over time.

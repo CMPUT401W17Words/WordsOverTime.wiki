@@ -1,6 +1,6 @@
 **Glossary**
 
-Corpus - A large and structured set of text.
+Corpus - A large and structured set of text gathered from various documents, used within our project for analyzing the words and allowing the user to get info on those words.
 
 CBOW/Continuous Bag of Word - A model that predicts a target word from its context.
 

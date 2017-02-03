@@ -4,6 +4,7 @@ Google’s word2vec tools:
  https://radimrehurek.com/gensim/
 
 Newspaper articles on Albertan natural resources, to be used as input: http://www.ualberta.ca/hollis/files/articles-can.tgz
+
 Tools to calculate tfidf: 
 https://textblob.readthedoc.io/en/latet/index.html
 

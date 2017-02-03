@@ -1,5 +1,5 @@
  * [Project Overview](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Project-Overview)
- * [Storyboard and UI(https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Storyboard-and-UI)
+ * [Storyboard and UI](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Storyboard-and-UI)
  * [Glossary](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Glossary)
  * [User Stories](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/User-Stories)
  * [Technical Resources](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Technical-Resources)

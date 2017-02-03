@@ -71,6 +71,7 @@ Ensure that if a location source from which there are no articles to be found, a
 -Test: After receiving an outputted .csv file, it can be entered into a database and then input into the system as a chunk, and the graph and data should be the same as the first time the data was output.
 
 **Stretch user stories:**
+
 S1) As a user, I want to receive a visual representation of how pairwise distances in a given list of words changes across time.
 
 -Test:

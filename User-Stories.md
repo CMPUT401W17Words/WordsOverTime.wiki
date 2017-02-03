@@ -36,11 +36,11 @@ Ensure that if a location source from which there are no articles to be found, a
 
 9) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x appears in the article.
 
--Test:
+-Test: ?
 
 10) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x does not appear in the article.
 
--Test:
+-Test: ?
 
 11) As a user, I want to specify a document and receive the average valence of all words contained in that document which also appear in the given sentiment dictionary.
 

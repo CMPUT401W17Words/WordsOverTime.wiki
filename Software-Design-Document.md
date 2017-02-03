@@ -1,6 +1,6 @@
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/architecture2.png)
 
-Client components
+Client components:
 
 
 Word Analysis Requester: handles user input, such as when a user requests a word analysis to be performed
@@ -9,7 +9,7 @@ Word Analysis Display: displays the results of a word analysis graphically
 
 Corpus CSV File Source: a database of CSV files held by the stakeholders containing corpora to be processed and entered into the Word Database
 
-Server components
+Server components:
 
 
 Word Analysis Coordinator: receives a user's request for a word analysis, then handles it by asking Word Data Retrieval for the necessary data and the Word Data Analyzer to perform the necessary analyses. The results are then sent to the requesting client.

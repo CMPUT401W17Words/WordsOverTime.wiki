@@ -92,16 +92,15 @@ S1) As a user, I want to receive a visual representation of how pairwise distanc
 
 S2) As a user, I want to be able to automatically harvest documents and their metadata from a database.
 
--Test:
+-Test: Create a test document and try to automatically harvest it into a .csv file, and verify that all of the data and metadata are stored in the correct places.
 
 S3) As a user, I want to be able to harvest time-stamped posts from social media websites, such as Facebook, given a list of user names.
 
--Test:
+-Test: Create a test post and try to automatically harvest it into a .csv file, and verify that all of the data and metadata are stored in the correct places.
 
 S4) As a user, I want to input a specific keyword and receive as output a graph of the change in sentiment over time of all documents containing that keyword.
 
--Test:
-
+-Test: Input a keyword for which all documents it appears in are known, along with its sentiment over time, and verify that the graph outputs the expected values.
 
 **Technical Resources**
 

@@ -112,13 +112,17 @@ S4) As a user, I want to input a specific keyword and receive as output a graph 
 
 Google’s word2vec tools:
  https://radimrehurek.com/gensim/
+
 Newspaper articles on Albertan natural resources, to be used as input: http://www.ualberta.ca/hollis/files/articles-can.tgz
 Tools to calculate tfidf: 
 https://textblob.readthedoc.io/en/latet/index.html
+
 Django web framework:
 https://docs.djangoproject.com/en/1.10/
+
 Mysql database:
 https://dev.mysql.com/doc/
+
 Apache web server:
 https://httpd.apache.org/docs/
 

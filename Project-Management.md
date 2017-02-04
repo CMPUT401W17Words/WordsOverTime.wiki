@@ -1,6 +1,6 @@
 **Story-mapping release plan**
 * Note: the purple cards are stretch user stories
-![401-1](https://cloud.githubusercontent.com/assets/11567730/22583611/ed94f6fa-e9aa-11e6-9ae3-401bded6aea6.png)
+![401-1](https://cloud.githubusercontent.com/assets/11567730/22615595/176273e0-ea55-11e6-8840-8b643d6c76ff.png)
 
 **Member responsibilities overview:**
 * HTML will be handled by Xingqi

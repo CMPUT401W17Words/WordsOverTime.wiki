@@ -5,7 +5,7 @@
 -Test: Input a range of dates that will contain a small number of known articles, and verify that the expected articles and only the expected articles are in the chunk that is output.
 Ensure that if a range of dates within which there are no articles to be found, an appropriate message is displayed to the user.
 
-2) As a user, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on other criteria such as source location. The output should be either the CBOW or skipgram for each chunk.
+2) As a user, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on source location. The output should be either the CBOW or skipgram for each chunk.
 
 -Test: Input a location source that will contain a small number of known articles, and verify that the expected articles and only the expected articles are in the chunk that is output.
 Ensure that if a location source from which there are no articles to be found, an appropriate message is displayed to the user.

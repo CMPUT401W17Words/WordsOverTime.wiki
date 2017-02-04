@@ -70,6 +70,14 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: After receiving an outputted .csv file, it can be entered into a database and then input into the system as a chunk, and the graph and data should be the same as the first time the data was output.
 
+18) As an admin, I want to store a corpus of text into an indexed database that is optimized for word search.
+
+-Test: Input a small corpus of text into the created indexed database and ensure that all articles from the corpus are appropriately stored.
+
+19) As an unauthorized user, I want to be able to authenticate through a login in order to access the application.
+
+-Test: Verify that an unauthorized user cannot access the application. Then verify that all aspects of the application are available after authenticating.
+
 **Stretch user stories:**
 
 S1) As a user, I want to receive a visual representation of how pairwise distances in a given list of words changes across time.

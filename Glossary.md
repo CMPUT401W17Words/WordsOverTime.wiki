@@ -15,3 +15,5 @@ Valence - The positivity or negativity surrounding a word.
 Arousal - The strength of the response gotten from a word.
 
 Chunk - A subset of a larger corpus of text that is grouped together by either publication date or source location. The grouping criteria can be specified by the user.
+
+User - Refers to an authorized user who has authenticated through a log in

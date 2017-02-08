@@ -14,11 +14,11 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: Input a list of simple words whose N most similar words are known, and verify that the output is what is expected. Test with various N values.
 
-4) As a user, I want to input a list of word pairs, and receive back the cosine distance in each output matrix.
+4#) As a user, I want to input a list of word pairs, and receive back the cosine distance in each output matrix.
 
 -Test: Input a small list of pair words for which the cosine distance in each output matrix is known, and verify that the output is the expected results.
 
-5) As a user, I want to input a list of words as a text file, and receive back the cosine distance in each output matrix for all possible pairs of words in the list. 
+5#) As a user, I want to input a list of words as a text file, and receive back the cosine distance in each output matrix for all possible pairs of words in the list. 
 
 -Test: Input a small list of words for which the cosine distance for all possible pairs is calculated by hand, and verify that the output gives the expected results.
 
@@ -58,7 +58,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: Input a document with few words whose tf-idf and arousal values are known and verify that the output contains the correct words and their associated values. Test with documents with fewer than five words that appear in both the document and the sentiment dictionary to ensure that cases like this are properly handled (for example if there are only three, then the output should include only those three words and nothing extra)
 
-15) As a user, I want to specify articles by chunk and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
+15) As a user, I want to specify articles by chunk and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.# ways to split
 
 -Test: Input a chunk of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data.
 
@@ -95,3 +95,7 @@ S3) As a user, I want to be able to harvest time-stamped posts from social media
 S4) As a user, I want to input a specific keyword and receive as output a graph of the change in sentiment over time of all documents containing that keyword.
 
 -Test: Input a keyword for which all documents it appears in are known, along with its sentiment over time, and verify that the graph outputs the expected values.
+
+
+#) what if words not in dictionary
+#)

@@ -1,4 +1,17 @@
-**Feb 8, 2017**  
+### January 25, 2017  
+Initial meeting, introductions, etc.
+ 
+===================
+### January 30, 2017  
+First client meeting.  
+
+===================
+### February 1, 2017  
+Pre-demo 1 meeting.  
+
+===================
+### February 8, 2017
+First pre-demo 2 meeting  
 -Have changes done by Monday  
 
 _To do for next meeting:_  

@@ -20,7 +20,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: Input a small list of pair words for which the cosine distance in each output matrix is known, and verify that the output is the expected results.
 
-** **Need to find out what exactly cosine distance is representing as well as what is meant by inputting as a text file
+** **Need to find out what exactly cosine distance is representing as well as what is meant by inputting as a text file**
 
 5) As a user, I want to input a list of words as a text file, and receive back the cosine distance in each output matrix for all possible pairs of words in the list. 
 

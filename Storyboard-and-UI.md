@@ -1,2 +1,2 @@
-[[Images/wireframe1.png]]
-[[Images/wireframe2.png]]
+[[Images/wireframe4.png]]
+[[Images/wireframe3.png]]

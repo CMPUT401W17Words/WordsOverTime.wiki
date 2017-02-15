@@ -4,7 +4,7 @@ Corpus - A large and structured set of text gathered from various documents, use
 
 CBOW/Continuous Bag of Word - A model that predicts a target word from its context.
 
-Skipgram - A model that predicts context from a target word.
+Skipgram - A neural network model, such as Google's Word2Vec, that predicts context from a target word based off info it's already been given and learned from.
 
 Similarity - A measure of likeness between words based on their vectors. Within our system, it is given as cos(theta).
 

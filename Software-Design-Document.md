@@ -31,3 +31,7 @@ CSV File Processor: parses and processes corpora data in CSV files into a format
 Word Data Entry: receives data from the CSV File Processor to enter into the Word Database
 
 Word Database: mySQL database that stores words and associated metadata based on corpora fed from CSV files
+
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence.png)
+
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence3.png)

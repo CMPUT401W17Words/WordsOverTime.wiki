@@ -38,8 +38,8 @@ _More questions for clients:
 -Clarify "cosine distance in each output matrix for a given list of word pairs"
 
 To-dos:
--Tommy: implement skipgram
--Connor: implement tfidf
--Xingqi: work on UI
--D'Arcy: set up database tables
--Tiegan: set up database tables
+-Tommy: implement skipgram 
+-Connor: implement tfidf 
+-Xingqi: work on UI 
+-D'Arcy: set up database tables 
+-Tiegan: set up database tables 

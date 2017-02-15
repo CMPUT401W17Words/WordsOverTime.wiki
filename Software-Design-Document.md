@@ -4,7 +4,7 @@
 
 ======================
 
-### Software Design:
+### Component Diagram:
 
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/component2.png)
 
@@ -32,6 +32,12 @@ Word Data Entry: receives data from the CSV File Processor to enter into the Wor
 
 Word Database: mySQL database that stores words and associated metadata based on corpora fed from CSV files
 
+======================
+
+### Sequence Diagrams:
+
+User requesting an analysis:
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence.png)
 
+Admin entering corpula into the database:
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence3.png)

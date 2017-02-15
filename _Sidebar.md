@@ -1,6 +1,6 @@
 * [Home](https://github.com/CMPUT401W17Words/WordsOverTime/wiki)
 * [Meeting Notes](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Meetings)
-* [Sprint 1](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Sprint-1)
+* [Sprints 1 and 2](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Sprints-1-and-2)
     * [Requirements Document](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Requirements-Document)
         * [Project Overview](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Project-Overview)
         * [Storyboard And UI](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Storyboard-and-UI)

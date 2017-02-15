@@ -2,7 +2,7 @@
 
 Corpus - A large and structured set of text gathered from various documents, used within our project for analyzing the words and allowing the user to get info on those words.
 
-CBOW/Continuous Bag of Word - A model that predicts a target word from its context.
+CBOW/Continuous Bag of Words - A neural network model that predicts a target word from its context.
 
 Skipgram - A neural network model, such as Google's Word2Vec, that predicts context from a target word based off info it's already been given and learned from.
 

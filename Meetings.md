@@ -27,3 +27,19 @@ _Questions for clients: (to be added to)_
 -Elaborate on what pairwise data they want (i.e. Sky and sun? Sky and not sun?)
 -Which systems should we prioritize first?  
 -Is it ok if some queries are slow?  
+
+===================
+### February 15, 2017
+
+UML class diagrams: will require two
+
+_More questions for clients:
+-Clarify "N closest neighbors in each output matrix for a given list of words"
+-Clarify "cosine distance in each output matrix for a given list of word pairs"
+
+To-dos:
+-Tommy: implement skipgram
+-Connor: implement tfidf
+-Xingqi: work on UI
+-D'Arcy: set up database tables
+-Tiegan: set up database tables

@@ -1,3 +1,11 @@
+### High Level Architecture:
+
+![HLA](http://i.imgur.com/ddYGpZQ.png)
+
+======================
+
+### Software Design:
+
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/architecture2.png)
 
 Client components:

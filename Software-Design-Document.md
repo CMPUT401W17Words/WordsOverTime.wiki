@@ -6,7 +6,7 @@
 
 ### Software Design:
 
-![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/architecture2.png)
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/component2.png)
 
 Client components:
 

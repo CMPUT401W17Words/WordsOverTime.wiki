@@ -39,7 +39,11 @@ _More questions for clients:
 
 To-dos:
 -Tommy: implement skipgram 
--Connor: implement tfidf 
+
+-Connor: implement tfidf
+ 
 -Xingqi: work on UI 
+
 -D'Arcy: set up database tables 
+
 -Tiegan: set up database tables 

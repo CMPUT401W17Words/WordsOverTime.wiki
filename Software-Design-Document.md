@@ -45,4 +45,4 @@ Admin entering corpula into the database:
 ======================
 
 ### UML Class Diagram for Processing Layer:
-![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/uml.png)
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/uml2.png)

@@ -10,4 +10,4 @@
         * [Glossary](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Glossary)
     * [Software Design Document](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Software-Design-Document)
     * [Project Management](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Project-Management)
-        * [Task Estimates and Priority](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Glossary)
+        * [Task Estimates and Priority](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Estimate-and-priorites)

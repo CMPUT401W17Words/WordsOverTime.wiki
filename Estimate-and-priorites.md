@@ -13,12 +13,12 @@
 * Assigned person:
 
 6) As a user, I want to specify a chunk of the corpus and receive measures of word frequency of a given keyword in that chunk.
-* Time Estimate: 
+* Time Estimate: 1 day
 * Assigned person:
 
 8) As a user, I want to specify a chunk of the corpus and receive measures of average term frequency-inverse document frequency for each word in the chunk.
-* Time Estimate: 
-* Assigned person:
+* Time Estimate: 5 days
+* Assigned person: Connor
 
 11) As a user, I want to specify a document and receive the average valence of all words contained in that document which also appear in the given sentiment dictionary.
 * Time Estimate: 
@@ -29,16 +29,16 @@
 * Assigned person:
 
 15) As a user, I want to specify a chunk of articles based on publication date or source and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
-* Time Estimate: 
-* Assigned person:
+* Time Estimate: 1 week
+* Assigned person: Connor (the graph display part)
 
 16) As a user, I want to specify articles by a list of keywords and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
-* Time Estimate: 
-* Assigned person:
+* Time Estimate: 1 week
+* Assigned person: Connor (the graph display part)
 
 18) As an admin, I want to store a corpus of text into an indexed database that is optimized for word search.
 * Time Estimate: 
-* Assigned person:
+* Assigned person: 
 
 17) As a user, I want to receive a .csv file of any visualized data that is output.
 * Time Estimate: 

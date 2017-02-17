@@ -13,8 +13,8 @@
 * Assigned person:
 
 6) As a user, I want to specify a chunk of the corpus and receive measures of word frequency of a given keyword in that chunk.
-* Time Estimate: 1 day
-* Assigned person:
+* Time Estimate: 2 days
+* Assigned person: Connor
 
 8) As a user, I want to specify a chunk of the corpus and receive measures of average term frequency-inverse document frequency for each word in the chunk.
 * Time Estimate: 5 days
@@ -51,15 +51,15 @@
 * Assigned person:
 
 7) As a user, I want to specify a chunk of the corpus and receive measures of relative word frequency of a given keyword in that chunk, as compared to a global word frequency in the entire corpus.
-* Time Estimate: 
+* Time Estimate: 2 days
 * Assigned person:
 
 13) As a user, I want to specify a document and receive the average valence of the five words in the document with the highest tf-idf values.
-* Time Estimate: 
-* Assigned person:
+* Time Estimate: 5 days (should be reduced once work to calculate valence and tf-idf are finished)
+* Assigned person: Connor
 
 14) As a user, I want to specify a document and receive the average arousal of the five words in the document with the highest tf-idf values.
-* Time Estimate: 
+* Time Estimate: 5 days (should be reduced once work to calculate arousal and tf-idf are finished)
 * Assigned person:
 
 19) As an unauthorized user, I want to be able to authenticate through a login in order to access the application.

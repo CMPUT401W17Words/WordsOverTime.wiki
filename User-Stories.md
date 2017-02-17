@@ -1,13 +1,11 @@
 **User stories:**
 
-1) As a user, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on publication date. The output should be either the CBOW or skipgram for each chunk.
+1) As an admin, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on publication date. The output should be either the CBOW or skipgram matrix for each chunk.
 
 -Test: Input a range of dates that will contain a small number of known articles, and verify that the expected articles and only the expected articles are in the chunk that is output.
 Ensure that if a range of dates within which there are no articles to be found, an appropriate message is displayed to the user.
 
-** **Should this be written as: "As an admin, I want to specify a range of dates and receive a chunk of articles published during this range. The chunk should generate a matrix of words contained in it."? and similarly for #2?**
-
-2) As a user, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on source location. The output should be either the CBOW or skipgram for each chunk.
+2) As an admin, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on source location. The output should be either the CBOW or skipgram matrix for each chunk.
 
 -Test: Input a location source that will contain a small number of known articles, and verify that the expected articles and only the expected articles are in the chunk that is output.
 Ensure that if a location source from which there are no articles to be found, an appropriate message is displayed to the user.
@@ -20,9 +18,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: Input a small list of pair words for which the cosine distance in each output matrix is known, and verify that the output is the expected results.
 
-** **Need to find out what exactly cosine distance is representing as well as what is meant by inputting as a text file**
-
-5) As a user, I want to input a list of words as a text file, and receive back the cosine distance in each output matrix for all possible pairs of words in the list. 
+5) As a user, I want to input a list of words, and receive back the cosine distance in each output matrix for all possible pairs of words in the list. 
 
 -Test: Input a small list of words for which the cosine distance for all possible pairs is calculated by hand, and verify that the output gives the expected results.
 
@@ -42,7 +38,7 @@ Ensure that if a location source from which there are no articles to be found, a
 
 -Test: input x and y and the specific chunk of corpus in which the probability or x y both in the article is known, and verify that the output is the expected result. 
 
-** **Need to ask the client to elaborate what it is that they want for this story and the next one**
+** **Note: Waiting to hear from the client about what exactly the 'pairwise probability' means for story 9 and 10**
 
 10) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x does not appear in the article.
 
@@ -70,11 +66,11 @@ If there are no words in the document that also appear in the sentiment dictiona
 
 15) As a user, I want to specify a chunk of articles based on publication date or source and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.# ways to split
 
--Test: Input a chunk of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data.
+-Test: Input a chunk of articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data. If there are no articles that exist within the date or from the course specified, a message should relay this to the user.
 
 16) As a user, I want to specify articles by a list of keywords and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
 
--Test: Input a list of keywords that appear in articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data. Verify that all articles which are expected to appear given a certain keyword actually do appear in the data by using a small set of articles and choosing a keyword for which the articles that it appears in and does not appear in are known.
+-Test: Input a list of keywords that appear in articles whose metadata changes over a given period of time are known. Verify that the graph accurately represents this data. Verify that all articles which are expected to appear given a certain keyword actually do appear in the data by using a small set of articles and choosing a keyword for which the articles that it appears in and does not appear in are known. If no articles exist that contain the keywords given, a message should relay this to the user.
 
 17) As a user, I want to receive a .csv file of any visualized data that is output.
 
@@ -105,7 +101,3 @@ S3) As a user, I want to be able to harvest time-stamped posts from social media
 S4) As a user, I want to input a specific keyword and receive as output a graph of the change in sentiment over time of all documents containing that keyword.
 
 -Test: Input a keyword for which all documents it appears in are known, along with its sentiment over time, and verify that the graph outputs the expected values.
-
-
-#) what if words not in dictionary
-#)

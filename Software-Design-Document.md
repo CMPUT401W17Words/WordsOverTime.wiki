@@ -40,4 +40,4 @@ User requesting an analysis:
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence.png)
 
 Admin entering corpula into the database:
-![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence3.png)
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence4.png)

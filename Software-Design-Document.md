@@ -41,3 +41,8 @@ User requesting an analysis:
 
 Admin entering corpula into the database:
 ![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/sequence4.png)
+
+======================
+
+### UML Class Diagram for Processing Layer:
+![](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/uml.png)

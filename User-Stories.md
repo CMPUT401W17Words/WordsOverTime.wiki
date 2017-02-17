@@ -10,7 +10,7 @@ Ensure that if a range of dates within which there are no articles to be found, 
 -Test: Input a location source that will contain a small number of known articles, and verify that the expected articles and only the expected articles are in the chunk that is output.
 Ensure that if a location source from which there are no articles to be found, an appropriate message is displayed to the user.
 
-3) As a user, I want to input a list of words in a text file, and receive back the N most similar words. Similarity is measured by how close in meaning two words are, and is found by finding the closest neighbors in the matrix of the list of words.
+3) As a user, I want to input a list of words, and receive back the N most similar words. Similarity is measured by how close in meaning two words are, and is found by finding the closest neighbors in the matrix of the list of words.
 
 -Test: Input a list of simple words whose N most similar words are known, and verify that the output is what is expected. Test with various N values.
 

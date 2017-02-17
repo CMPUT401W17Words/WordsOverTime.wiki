@@ -1,4 +1,4 @@
-**Must do (minimum viable product):**
+# **Must do (minimum viable product):**
 
 1) As an admin, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on publication date. The output should be either the CBOW or skipgram matrix for each chunk.
 * Time Estimate: 
@@ -44,7 +44,7 @@
 * Time Estimate: 
 * Assigned person:
 
-**Should do:**
+# **Should do:**
 
 4) As a user, I want to input a list of word pairs, and receive back the cosine distance in each output matrix.
 * Time Estimate: 
@@ -66,7 +66,7 @@
 * Time Estimate: 
 * Assigned person:
 
-**Would be nice:**
+# **Would be nice:**
 
 5) As a user, I want to input a list of words, and receive back the cosine distance in each output matrix for all possible pairs of words in the list.
 * Time Estimate: 

@@ -6,3 +6,6 @@
 * HTML will be handled by Xingqi
 * Backend SQL will be handled by D'Arcy and Tiegan
 * Frontend Django/Python will be handled by Connor and Tommy
+
+**Detailed Expectations and Responsibilities:**  
+[Estimates and Priorities](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Estimate-and-priorites)

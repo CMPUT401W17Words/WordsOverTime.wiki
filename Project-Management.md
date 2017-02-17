@@ -1,5 +1,5 @@
 **Story Mapping Release Plan**
-* Yellow sticky notes are normal user stories, purple sticky notes are stretch goals.
+* Yellow sticky notes are normal user stories, purple sticky notes are stretch goals.  
 ![401 Plan](http://i.imgur.com/c4u2Lxu.png)
 
 **Member Responsibilities Overview:**

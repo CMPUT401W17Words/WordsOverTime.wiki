@@ -36,6 +36,7 @@ UML class diagrams: will require two
 _More questions for clients:
 -Clarify "N closest neighbors in each output matrix for a given list of words"
 -Clarify "cosine distance in each output matrix for a given list of word pairs"
+-Are words case sensitive?
 
 To-dos:
 -Tommy: implement skipgram 

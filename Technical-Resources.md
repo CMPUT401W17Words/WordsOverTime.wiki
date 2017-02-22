@@ -22,3 +22,9 @@ https://httpd.apache.org/docs/
 
 StoriesOnBoard story-mapping tools:
 http://storiesonboard.com/
+
+Data visualization tool:
+https://d3js.org/
+
+Line graph reference:
+http://bl.ocks.org/mccannf/1629644

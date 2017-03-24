@@ -1,1 +1,18 @@
-Documentation stuff goes here.
+User Manual
+==============
+In the WordsOverTime website, you search things.
+
+Admin Notes
+=============
+In order to work upon the WordsOverTime website, you will first need to clone the Git repo.  
+```git clone https://github.com/CMPUT401W17Words/WordsOverTime.git```
+
+Next, as this code was built upon Python version 2.7, make sure you have that version installed. Then, in the command line, type:
+```virtualenv venv```  
+```source venv/bin/activate```  
+```pip install -r requirements.txt```
+
+From there, you are ready to work upon the WordsOverTime website. In order to start running it, simply type:
+```python manage.py runserver```
+
+And go to http://127.0.0.1:8000/, where the website will be displayed for you.

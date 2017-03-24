@@ -14,7 +14,7 @@
 
 5) As a user, I want to input a list of words, and receive back the cosine distance in each output matrix for all possible pairs of words in the list.
 * Time Estimate: 4 days
-* Assigned To: Tommy
+* Completed By: Tommy
 
 9) As a user, I want to specify a chunk of the corpus, as well as a pair of words x and y. For each article in the given chunk, I want to receive the probability that word y will appear in the article given that x appears in the article.
 * Time Estimate: 6 days

@@ -50,10 +50,6 @@
 
 ## Current User Stories (Sprint 4)
 
-2) As an admin, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on source location. The output should be either the CBOW or skipgram matrix for each chunk.
-* Time Estimate: 1 day
-* Completed By: Tiegan, Tommy
-
 6) As a user, I want to specify a chunk of the corpus and receive measures of word frequency of a given keyword in that chunk.
 * Time Estimate: 2 days
 * Completed By: Tommy
@@ -66,6 +62,10 @@
 * Time Estimate: 5 days
 * Completed By: Tommy
 
+15) As a user, I want to specify a chunk of articles based on publication date and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
+* Time Estimate: 7 days
+* Completed By: Connor
+
 16) As a user, I want to specify articles by a list of keywords and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
 * Time Estimate: 7 days
 * Completed By: Connor
@@ -76,8 +76,11 @@
 * ~~Time Estimate: 5 days~~  
 * ~~Assigned To:~~  
 
-(modify this)
-15) As a user, I want to specify a chunk of articles based on publication date or source and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
+2) As an admin, I want to be able to split a corpus of texts (given in a .csv file) into chunks based on source location. The output should be either the CBOW or skipgram matrix for each chunk.
+* Time Estimate: 1 day
+* Assigned To: Tommy
+
+15) As a user, I want to specify a chunk of articles based on location and receive as output a visual representation (line graph) of metadata (average valence and arousal) changes over that selection of articles. I want to have the option to specify the aggregation granularity of the results.
 * Time Estimate: 7 days
 * Assigned To: Connor
 

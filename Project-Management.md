@@ -3,7 +3,7 @@
 * Yellow sticky notes are normal, undone user stories.  
 * Purple sticky notes are stretch goals.  
 * White sticky notes are originally planned but cancelled user stories. 
-![Words Over Time Plan](http://i.imgur.com/cKyyfit.png) 
+![Words Over Time Plan](http://i.imgur.com/UeMN1A9.png) 
 (After Sprint 3: [Words Over Time Plan](http://i.imgur.com/P8ANBxs.png))  
 (After Sprint 2: [Original Words Over Time Plan](http://i.imgur.com/c4u2Lxu.png))  
 

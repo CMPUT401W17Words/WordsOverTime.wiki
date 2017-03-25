@@ -12,12 +12,19 @@
 * Backend SQL (MySQL) will be handled by D'Arcy and Tiegan
 * Frontend Django/Python will be handled by Connor and Tommy
 
-**New Member Responsibilities Overview (as of Sprint 4):**
+**Sprint 4 Member Responsibilities Overview:**
 * HTML (Nginx) will be handled by Xingqi
 * Backend SQL (MySQL) and miscellaneous Django things will be handled by D'Arcy
 * Backend Django will be handled by Tommy
 * Frontend Django will be handled by Connor
 * Project Management will be handled by Tiegan
+
+**Sprint 5 Member Responsibilities Overview:**
+* HTML will be handled by Xingqi
+* Database testing will be handled by D'Arcy
+* Backend Django testing will be handled by Tommy
+* Graphs will be handled by Connor
+* UI testing (Selenium) + client documentation + presentation will be handled by Tiegan
 
 **Detailed Time Estimates and Responsibilities:**  
 * [Estimates and Priorities](https://github.com/CMPUT401W17Words/WordsOverTime/wiki/Estimate-and-Priorites)

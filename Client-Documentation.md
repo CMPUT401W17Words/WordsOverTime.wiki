@@ -10,7 +10,8 @@ In order to work upon the WordsOverTime website, you will first need to clone th
 Next, as this code was built upon Python version 2.7, make sure you have that version installed. Then, in the command line, type:
 ```virtualenv venv```  
 ```source venv/bin/activate```  
-```pip install -r requirements.txt```
+```pip install -r requirements.txt```  
+Note: It may be necessary to run ```pip install --upgrade pip``` in order to install SciPy.
 
 From there, you are ready to work upon the WordsOverTime website. In order to start running it, simply type:
 ```python manage.py runserver```

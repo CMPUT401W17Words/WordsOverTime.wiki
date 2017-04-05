@@ -17,3 +17,15 @@ From there, you are ready to work upon the WordsOverTime website. In order to st
 ```python manage.py runserver```
 
 And go to http://127.0.0.1:8000/, where the website will be displayed for you.
+
+install python2.7
+install gensim
+install django
+install gnuicorn
+install nginx
+install mysql + other stuff, option to move where database is saved, my.cnf file, etc
+git clone project
+python manage.py migrate
+python manage.py makemigration
+mysql stuff, create users for django
+python manage.py generatedatabase

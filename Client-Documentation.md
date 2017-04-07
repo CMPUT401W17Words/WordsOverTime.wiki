@@ -61,51 +61,52 @@ $MYSQL_HOME/my.cnf
 The version we used is below, but WILL need to be modified to your particular setup
 Before making changes to this file, run 
 ```service mysql stop```
-#############################################
-#
-# The MySQL database server configuration file.
-#
-# You can copy this to one of:
-# - "/etc/mysql/my.cnf" to set global options,
-# - "~/.my.cnf" to set user-specific options.
-#
-# One can use all long options that the program supports.
-# Run program with --help to get a list of available options and with
-# --print-defaults to see which it would actually understand and use.
-#
-# For explanations see
-# http://dev.mysql.com/doc/mysql/en/server-system-variables.html
 
-#
-# * IMPORTANT: Additional settings that can override those from this file!
-#   The files must end with '.cnf', otherwise they'll be ignored.
-#
-
-!includedir /etc/mysql/conf.d/
-!includedir /etc/mysql/mysql.conf.d/
-
-[mysqld]
-#buffer_pool_size is how much ram you're willing to give mysql. on dedicated machines this should be ~75% of total system ram
-innodb_buffer_pool_size = 6000M
-#log_file_size is just that. how much stuff it remembers. should be 20% of buffer pool
-innodb_log_file_size = 1500M
-#How big of a packet can be sent. Some queries in this system may send very large packets. This may need to be raised in the future.
-max_allowed_packet = 64M
-
-#the following five options will greatly increase speed of database entry, but should be disabled during normal use
-innodb_doublewrite = 0
-skip-log-bin
-skip-sync_binlog
-innodb_support_xa = 0
-innodb_flush_log_at_trx_commit = 2
-
-#These four determine how long mysql will wait for another command. We raised them to compensate for long queries
-wait_timeout = 28800
-interactive_timeout = 28800
-connect-timeout= 31536000
-net_write_timeout = 28800 
-
-#############################################
+```#############################################```
+```#```
+```# The MySQL database server configuration file.```
+```#```
+```# You can copy this to one of:```
+```# - "/etc/mysql/my.cnf" to set global options,```
+```# - "~/.my.cnf" to set user-specific options.```
+```# ```
+```# One can use all long options that the program supports.```
+```# Run program with --help to get a list of available options and with```
+```# --print-defaults to see which it would actually understand and use. ```
+```# ```
+```# For explanations see```
+```# http://dev.mysql.com/doc/mysql/en/server-system-variables.html```
+``` ```
+```#```
+```# * IMPORTANT: Additional settings that can override those from this file!```
+```#   The files must end with '.cnf', otherwise they'll be ignored.```
+```#```
+``` ```
+```!includedir /etc/mysql/conf.d/```
+```!includedir /etc/mysql/mysql.conf.d/```
+``` ```
+```[mysqld]
+```#buffer_pool_size is how much ram you're willing to give mysql. on dedicated machines this should be ~75% of total system ram```
+```innodb_buffer_pool_size = 6000M```
+```#log_file_size is just that. how much stuff it remembers. should be 20% of buffer pool```
+```innodb_log_file_size = 1500M```
+```#How big of a packet can be sent. Some queries in this system may send very large packets. This may need to be raised in the future.```
+```max_allowed_packet = 64M```
+``` ```
+```#the following five options will greatly increase speed of database entry, but should be disabled during normal use```
+```innodb_doublewrite = 0```
+```skip-log-bin```
+```skip-sync_binlog```
+```innodb_support_xa = 0```
+```innodb_flush_log_at_trx_commit = 2 ```
+``` ```
+```#These four determine how long mysql will wait for another command. We raised them to compensate for long queries```
+```wait_timeout = 28800```
+```interactive_timeout = 28800```
+```connect-timeout= 31536000```
+```net_write_timeout = 28800 ```
+``` ```
+```#############################################```
 
 In addition, if you wish to store the database in a different drive you may wish to edit /etc/mysql/mysql.conf.d/mysqld.cnf
 http://stackoverflow.com/questions/1795176/how-to-change-mysql-data-directory has a good guide on the proccess.

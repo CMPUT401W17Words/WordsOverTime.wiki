@@ -124,6 +124,3 @@ From there, you are ready to work upon the WordsOverTime website. In order to st
 And go to http://127.0.0.1:8000/, where the website will be displayed for you.
 
 In order to run the Selenium tests, you must download GeckoDriver from https://github.com/mozilla/geckodriver/releases . After extracting it, move the binary file to ```/usr/local/bin``` and run ```chmod +x geckodriver``` on it.
-
-install mysql + other stuff, option to move where database is saved, my.cnf file, etc
-mysql stuff, create users for django

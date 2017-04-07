@@ -1,31 +1,48 @@
 User Manual
 ==============
-In the WordsOverTime website, you search things.
+In the WordsOverTime website, you are able to search a database containing several thousand documents and a dictionary of words containing their valence, arousal, etc.
+
+To use the website, you scroll down to the analysis section. You input some words for at least one of seven subcategories. Once your process has begin, all you need to do is just wait. Since it will take awhile for the query to finish, your results will be e-mailed to you.
+
+Some of the highlighted features include:
+* Selecting a starting date and an ending date for the range of documents to search over
+* Selecting when to split the dates (either year, month or week)
+* Being able to input a properly formatted text file for N-Neighbours, Cosine Distance, Pairwise Probabilities, Word Frequency and Relative Word Frequency
+* Being able to 
+* Being able to get the Cosine distance of a pair of words
+* Being able to get the TF/IDF of a word
+* Being able to get the word frequency and relative word frequency of a word
+* Being able to view a graph of the results
 
 Admin Notes
 =============
+Note that we assume you are working off a Linux machine. If you aren't then these steps may be different for you.
+
 In order to work upon the WordsOverTime website, you will first need to clone the Git repo.  
 ```git clone https://github.com/CMPUT401W17Words/WordsOverTime.git```
 
-Next, as this code was built upon Python version 2.7, make sure you have that version installed. Then, in the command line, type:
+Next, as this code was built upon Python version 2.7, make sure you have that version installed. If you don't, run:
+```sudo install python2.7```
+
+As well, make sure the following programs are installed:  
+```sudo install nginx```
+```sudo install mysql```
+
+Then, go to the directory where the cloned WordsOverTime folder is and in the command line, type:  
 ```virtualenv venv```  
 ```source venv/bin/activate```  
+```pip install --upgrade pip```  
 ```pip install -r requirements.txt```  
-Note: It may be necessary to run ```pip install --upgrade pip``` in order to install SciPy.
 
-From there, you are ready to work upon the WordsOverTime website. In order to start running it, simply type:
+From there, you are ready to work upon the WordsOverTime website. In order to start running it, type:
+```python manage.py makemigrations```
+```python manage.py migrate```
+```python manage.py generateddatabase```
 ```python manage.py runserver```
 
 And go to http://127.0.0.1:8000/, where the website will be displayed for you.
 
-install python2.7
-install gensim
-install django
-install gnuicorn
-install nginx
+In order to run the Selenium tests, you must download GeckoDriver from https://github.com/mozilla/geckodriver/releases . After extracting it, move the binary file to ```/usr/local/bin``` and run ```chmod +x geckodriver``` on it.
+
 install mysql + other stuff, option to move where database is saved, my.cnf file, etc
-git clone project
-python manage.py migrate
-python manage.py makemigration
 mysql stuff, create users for django
-python manage.py generatedatabase

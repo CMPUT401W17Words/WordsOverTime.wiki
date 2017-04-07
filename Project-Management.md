@@ -1,10 +1,11 @@
 **Story Mapping Release Plan**
 * Green sticky notes are normal, completed user stories.  
 * Yellow sticky notes are normal, undone user stories.  
-* Purple sticky notes are stretch goals.  
-* White sticky notes are originally planned but cancelled user stories. 
-![Words Over Time Plan](http://i.imgur.com/UeMN1A9.png) 
-(After Sprint 3: [Words Over Time Plan](http://i.imgur.com/P8ANBxs.png))  
+* Purple sticky notes are stretch/future goals.  
+* White sticky notes are originally planned but cancelled user stories.  
+![Post Sprint 5 Words Over Time Plan](http://i.imgur.com/MTxOuN9.png)
+(After Sprint 4: [Sprint 4 Words Over Time Plan](http://i.imgur.com/UeMN1A9.png))  
+(After Sprint 3: [Sprint 3 Words Over Time Plan](http://i.imgur.com/P8ANBxs.png))  
 (After Sprint 2: [Original Words Over Time Plan](http://i.imgur.com/c4u2Lxu.png))  
 
 **Original Member Responsibilities Overview:**

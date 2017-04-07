@@ -24,28 +24,98 @@ In order to work upon the WordsOverTime website, you will first need to clone th
 ```git clone https://github.com/CMPUT401W17Words/WordsOverTime.git```
 
 Next, as this code was built upon Python version 2.7, make sure you have that version installed. If you don't, run:
-```sudo install python2.7```
+```sudo apt-get update```
+```sudo apt-get install python2.7```
 
 As well, make sure the following programs are installed:  
-```sudo install nginx```
-```sudo install mysql```
+```sudo apt-get install nginx```
+```sudo apt install virtualenv```
+```sudo apt install python-pip```
+```sudo apt-get install libmysqlclient-dev```
+```sudo apt-get install mysql-server```
+Mysql will ask you to choose a password. 
+Please do not lose this password, as you will need it later.
 
-Then, go to the directory where the cloned WordsOverTime folder is and in the command line, type:  
-```virtualenv venv```  
-```source venv/bin/activate```  
+
+Then, go to the directory WordsOverTime and in the command line, type:  
+#```virtualenv venv```  
+#```source venv/bin/activate```  
 ```pip install --upgrade pip```  
 ```pip install -r requirements.txt```  
 
 Next, we need to configure MySQL to contain our WordsOverTime database.
 
-To contain the projectuser as defined in settings.py (necessary for running our tests):  
+To contain the projectuser as defined in WordsOverTime/mysite/settings.py (necessary for running our tests):
+So long as it matches in settings.py, you can choose whatever username/password you like
 ```mysql -u root -p```  
 ```(your password)```  
 ```CREATE USER projectuser@localhost IDENTIFIED BY '12345';```  
 ```grant all privileges on *.* to projectuser@localhost with grant option;```  
+```quit;```
+
+Here you may want to edit mysql's config file, usually found at one of: 
+/etc/my.cnf
+/etc/mysql/my.cnf
+$MYSQL_HOME/my.cnf
+
+The version we used is below, but WILL need to be modified to your particular setup
+Before making changes to this file, run 
+```service mysql stop```
+#############################################
+#
+# The MySQL database server configuration file.
+#
+# You can copy this to one of:
+# - "/etc/mysql/my.cnf" to set global options,
+# - "~/.my.cnf" to set user-specific options.
+#
+# One can use all long options that the program supports.
+# Run program with --help to get a list of available options and with
+# --print-defaults to see which it would actually understand and use.
+#
+# For explanations see
+# http://dev.mysql.com/doc/mysql/en/server-system-variables.html
+
+#
+# * IMPORTANT: Additional settings that can override those from this file!
+#   The files must end with '.cnf', otherwise they'll be ignored.
+#
+
+!includedir /etc/mysql/conf.d/
+!includedir /etc/mysql/mysql.conf.d/
+
+[mysqld]
+#buffer_pool_size is how much ram you're willing to give mysql. on dedicated machines this should be ~75% of total system ram
+innodb_buffer_pool_size = 6000M
+#log_file_size is just that. how much stuff it remembers. should be 20% of buffer pool
+innodb_log_file_size = 1500M
+#How big of a packet can be sent. Some queries in this system may send very large packets. This may need to be raised in the future.
+max_allowed_packet = 64M
+
+#the following five options will greatly increase speed of database entry, but should be disabled during normal use
+innodb_doublewrite = 0
+skip-log-bin
+skip-sync_binlog
+innodb_support_xa = 0
+innodb_flush_log_at_trx_commit = 2
+
+#These four determine how long mysql will wait for another command. We raised them to compensate for long queries
+wait_timeout = 28800
+interactive_timeout = 28800
+connect-timeout= 31536000
+net_write_timeout = 28800 
+
+#############################################
+
+In addition, if you wish to store the database in a different drive you may wish to edit /etc/mysql/mysql.conf.d/mysqld.cnf
+http://stackoverflow.com/questions/1795176/how-to-change-mysql-data-directory has a good guide on the proccess.
+
+after editing mysql config files, run:
+```sudo /etc/init.d/mysql restart```
 
 From there, you are ready to work upon the WordsOverTime website. In order to start running it, type:
 ```python manage.py makemigrations```
+```python manage.py makemigrations words```
 ```python manage.py migrate```
 ```python manage.py generateddatabase```
 ```python manage.py runserver```

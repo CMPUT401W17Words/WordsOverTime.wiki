@@ -119,7 +119,7 @@ Now we make the database with:
 ```python manage.py makemigrations words```
 ```python manage.py migrate```
 And finally, pass the absolute path of your sentiment dict and your articles can to this next command.
-```python manage.py generateddatabase```
+```python manage.py generatedatabase```
 
 But we're not done yet! now we need to start the server. Run these commands:
 ```sudo pip install gunicorn```

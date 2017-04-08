@@ -121,7 +121,23 @@ Now we make the database with:
 And finally, pass the absolute path of your sentiment dict and your articles can to this next command.
 ```python manage.py generatedatabase```
 
-But we're not done yet! now we need to start the server. Run these commands:
+
+
+But we're not done yet! now we need to start the server. 
+
+for basic service using Django's server application, you need to do a few things
+in the file /WordsOverTime/mysite/settings.py you need to add your ip address into the ALLOWED_HOSTS list, found on line 28.
+
+It  should look something like ```ALLOWED_HOSTS = ['199.116.235.53']``` when you finish with it.
+
+Then, run
+```sudo ufw allow 8000```
+```python manage.py runserver 0.0.0.0:8000```
+
+You can now connect to the words application at 'your.ip.addr.ess:8000/words'
+
+But for more stable, secure performace, follow the following instructions instead 
+Run these commands:
 ```sudo pip install gunicorn```
 ```sudo apt-get install nginx```
 Next, we need to change the configs for these two. 

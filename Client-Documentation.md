@@ -49,7 +49,8 @@ So long as it matches in settings.py, you can choose whatever username/password 
 ```mysql -u root -p```  
 ```(your password)```  
 ```CREATE USER projectuser@localhost IDENTIFIED BY '12345';```  
-```grant all privileges on *.* to projectuser@localhost with grant option;```  
+```grant all privileges on *.* to projectuser@localhost with grant option;```
+```CREATE DATABASE Generated_Data;```  
 ```quit;```
 
 Here you may want to edit mysql's config file, usually found at one of: 

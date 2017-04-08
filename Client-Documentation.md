@@ -28,7 +28,6 @@ Next, as this code was built upon Python version 2.7, make sure you have that ve
 ```sudo apt-get install python2.7```
 
 As well, make sure the following programs are installed:  
-```sudo apt-get install nginx```
 ```sudo apt install virtualenv```
 ```sudo apt install python-pip```
 ```sudo apt-get install libmysqlclient-dev```
@@ -114,13 +113,65 @@ http://stackoverflow.com/questions/1795176/how-to-change-mysql-data-directory ha
 after editing mysql config files, run:
 ```sudo /etc/init.d/mysql restart```
 
-From there, you are ready to work upon the WordsOverTime website. In order to start running it, type:
+Now we make the database with:
 ```python manage.py makemigrations```
 ```python manage.py makemigrations words```
 ```python manage.py migrate```
+And finally, pass the absolute path of your sentiment dict and your articles can to this next command.
 ```python manage.py generateddatabase```
-```python manage.py runserver```
 
-And go to http://127.0.0.1:8000/, where the website will be displayed for you.
+But we're not done yet! now we need to start the server. Run these commands:
+```sudo pip install gunicorn```
+```sudo apt-get install nginx```
+Next, we need to change the configs for these two. 
+Nginx has a list of sites available at /etc/nginx/sites-available
+Navigate there and create a file named 'WordsOverTime'
+
+and paste this in that file, but replace 127.0.0.1 with a name referring to your server:
+
+    server {
+        listen 80;
+        server_name 127.0.0.1;
+        proxy_read_timeout 3000s;
+
+        location = /favicon.ico { access_log off; log_not_found off; }
+        location /static/ {
+                root /WordsOverTime/words;
+        }
+
+        location / {
+                include proxy_params;
+                proxy_pass http://unix:/tmp/WordsOverTime.sock;
+        }
+    }
+
+Next, make a symbolic link to it in the sites-enabled folder with:
+```sudo ln -s /etc/nginx/sites-available/WordsOverTime /etc/nginx/sites-enabled/WordsOverTime```
+
+Next, navigate to /etc/systemd/system and make a file named 'gunicorn.service' with the contents
+
+    [Unit]
+    
+    Description=gunicorn daemon
+    After=network.target
+    
+    [Service]
+    User=ubuntu
+    Group=www-data
+    WorkingDirectory=/WordsOverTime
+    ExecStart=/usr/bin/gunicorn --workers 3 --bind unix:/tmp/WordsOverTime.sock mysite.wsgi:application --timeout 3000
+    
+    [Install]
+    WantedBy=multi-user.target
+
+Then call:
+```sudo systemctl enable gunicorn```
+```sudo systemctl start gunicorn```
+```sudo ufw allow 'Nginx Full'```
+
+And then restart your system
+after it loads up, you should be able to connect to ipaddress/words
+
+And go to http://127.0.0.1/, where the website will be displayed for you.
 
 In order to run the Selenium tests, you must download GeckoDriver from https://github.com/mozilla/geckodriver/releases . After extracting it, move the binary file to ```/usr/local/bin``` and run ```chmod +x geckodriver``` on it.

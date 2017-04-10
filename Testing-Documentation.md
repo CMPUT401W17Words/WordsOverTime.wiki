@@ -19,3 +19,6 @@ User Stories Not Tested
 ==================
 We failed to test the following stories:
 * Storing a corpus into the database
+* Visual Representation of Data Split by Time
+* Corpus Split by Location (never implemented that feature in final product)
+* Visual Representation of Data Split by Location (never implemented that feature in final product)

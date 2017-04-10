@@ -1,8 +1,8 @@
 User Manual
 ==============
-In the WordsOverTime website, you are able to use an easy-to-use user interface to create queries that search a database containing several thousand documents and a dictionary of words containing their valence, arousal, etc. and pull the results for you.
+In the WordsOverTime website, you are able to search documents and pull out values from them to see the change in word usage over time. The website has an easy-to-use user interface to input words over a time period. The website will then take your inputs and make those into queries that search a database containing several thousand documents and a dictionary of words containing values attributed to them (such as valence and arousal). Once the queries have been completed, the results will be gotten and e-mailed to the user, where they can view not only the results but also a graph displaying how the results change over that time period.
 
-To use the website, you scroll down to the analysis section. You input some valid words for at least one of seven subcategories. Once your process has begin, all you need to do is just wait. Since it will take awhile for the query to finish, your results will be e-mailed to you.
+To use the website, you scroll down to the analysis section. You input some valid words for at least one of seven subcategories. Once your process has begin, all you need to do is just wait. Due to the long waiting process, it is a necessity to enter an e-mail so your results can be sent to you.
 
 The main features of our website include:
 * Selecting a starting date and an ending date for the range of documents to search over

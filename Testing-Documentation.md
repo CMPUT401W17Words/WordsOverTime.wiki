@@ -2,8 +2,8 @@ Note: For running all the tests, the main tests involving the Django functions a
 ```python manage.py test```
 
 To see the test cases and traceability matrix for both the UI testing and function testing checkout:  
-[Test Cases](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pictures/TestCases.pdf)  
-[Traceability Matrix](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pictures/Traceability Matrix.pdf)  
+[Test Cases](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pdfs/TestCases.pdf)  
+[Traceability Matrix]("https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pdfs/Traceability Matrix.pdf")  
 
 Selenium/UI Testing
 ==================

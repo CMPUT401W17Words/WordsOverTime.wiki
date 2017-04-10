@@ -14,3 +14,8 @@ Function Testing
 ===================
 In order to run tests for the Django functions, run:  
 ```python manage.py test words```
+
+User Stories Not Tested
+==================
+We failed to test the following stories:
+* Storing a corpus into the database

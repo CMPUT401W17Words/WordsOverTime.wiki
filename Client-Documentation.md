@@ -32,6 +32,8 @@ Here is a step-by-step walkthrough of the site's basic usage:
 
 For any questions, further information, or to report an issue, please email WordsOverTimeProject@gmail.com or submit an issue on our Github.
 
+A PDF version of this document can be found here. <https://drive.google.com/open?id=0B29QNvUy1tjoRXRlQ0ZnUVB3MkE>
+
 Admin Notes
 =============
 Note that we assume you are working off a Linux machine. If you aren't then these steps may be different for you.

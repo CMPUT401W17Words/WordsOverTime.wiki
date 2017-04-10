@@ -19,7 +19,10 @@ User Stories Tested But Not Automated
 ==================
 We tested the following user stories, but we could not automate them:
 * Storing a corpus into the database
+   - Main way to test it is to first look at the table created by the database to make sure the table columns are all correct
+   - Then the next test for it is to see if the count of rows in articles_can matches the amount of rows put into the database
 * Visual Representation of Data Split by Time
+   - Main way to test it is to take a simple data set, create a graph out of it manually then compare that to the gotten graph
 
 User Stories Not Tested
 ==================

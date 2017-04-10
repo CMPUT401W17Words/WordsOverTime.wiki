@@ -2,18 +2,23 @@ User Manual
 ==============
 In the WordsOverTime website, you are able to use an easy-to-use user interface to create queries that search a database containing several thousand documents and a dictionary of words containing their valence, arousal, etc. and pull the results for you.
 
-To use the website, you scroll down to the analysis section. You input some words for at least one of seven subcategories. Once your process has begin, all you need to do is just wait. Since it will take awhile for the query to finish, your results will be e-mailed to you.
+To use the website, you scroll down to the analysis section. You input some valid words for at least one of seven subcategories. Once your process has begin, all you need to do is just wait. Since it will take awhile for the query to finish, your results will be e-mailed to you.
 
-Some of the highlighted features include:
+The main features of our website include:
 * Selecting a starting date and an ending date for the range of documents to search over
-* Selecting when to split the dates (either year, month or week)
+* Selecting when to split the dates (either by year, month or week)
+* Being able to get the N-closest related neighbours of any given words
+* Being able to get the Cosine distance of a pair of any given words
+* Being able to get the average TF/IDF of any given words
+* Being able to get the pairwise conditional probabilities (i.e. when word 1 and word 2 are in the same document, when word 1 is in a document but word 2 isn't, etc.) for any given pair of words
+* Being able to get the average valence and average arousal of given words
+* Being able to get the top 5 average valence and top 5 average arousal of given words
+* Being able to get the average valence and average arousal without any word input over the selected time period
+* Being able to get the top 5 average valence and top 5 average arousal without any word input over the selected time period
+* Being able to get the word frequency and relative word frequency of given words
 * Being able to input a properly formatted text file for N-Neighbours, Cosine Distance, Pairwise Probabilities, Word Frequency and Relative Word Frequency
-* Being able to get the N-closest related neighbours of a word (how are they close?)
-* Being able to get the Cosine distance of a pair of words
-* Being able to get the TF/IDF of a word
-* Being able to get the word frequency and relative word frequency of a word
-* Being able to view a graph of the results
 * Being able to get the results via e-mail and viewing them on the provided links
+* Being able to view a graph of the results
 * Being able to receive matrices of the results where appropriate
 
 Admin Notes

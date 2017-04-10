@@ -3,7 +3,7 @@ Note: For running all the tests, the main tests involving the Django functions a
 
 To see the test cases and traceability matrix for both the UI testing and function testing checkout:  
 [Test Cases](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pictures/TestCases.pdf)  
-[Traceability Matrix](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pictures/TraceabilityMatrix.pdf)  
+[Traceability Matrix](https://github.com/CMPUT401W17Words/WordsOverTime/blob/master/pictures/Traceability Matrix.pdf)  
 
 Selenium/UI Testing
 ==================

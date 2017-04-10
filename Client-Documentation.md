@@ -28,7 +28,7 @@ Here is a step-by-step walkthrough of the site's basic usage:
 3. For each analysis to be performed, enter the appropriate parameters in the format specified by the field. For text fields, either filling out the field or uploading a .txt file is appropriate, but not both.
 4. Enter your email.
 5. Submit. The results will be emailed to you when the analyses are complete. Depending on the types of analyses, this may take several days.
-6. The email you receive will contain links to a graph for each analysis as well as a CSV file corresponding to each graph. Each analysis can be uniquely identified by its numeric string. 
+6. The email you receive will contain links to a graph for each analysis as well as a CSV file corresponding to each graph. Each analysis can be uniquely identified by its numeric string. The email will also report any errors that have occurred. Errors typically occur when a word is sparse in the corpus.
 
 For any questions, further information, or to report an issue, please email WordsOverTimeProject@gmail.com or submit an issue on our Github.
 
